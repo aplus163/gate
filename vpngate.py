@@ -105,7 +105,6 @@ DEFAULT_EDGE_HOSTS = [
 "idc.urkeji.com:2087",
 "www.sloomb.com:443",
 "www.wto.org:8443",
-"bbs.alipansou.com:2083V
 "www.bis.gov:443",
 "www.dbs.com.sg:2053",
 "mfa.gov.ua:2083",
